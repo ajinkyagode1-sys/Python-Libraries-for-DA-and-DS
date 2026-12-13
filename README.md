@@ -1,2 +1,75 @@
-# Python-Libraries-for-DA-and-DS
-A practical Python repository covering essential libraries for Data Analytics and Data Science, with hands-on exercises and real-world applications.
+# Python Libraries for Data Analytics and Data Science
+
+## About This Repository
+
+This repository covers essential Python libraries used in Data Analytics and Data Science through practical coding exercises, assignments, and real-world examples.
+
+The main focus is on developing practical skills required for Data Analyst roles, while gradually building a foundation for Data Science.
+
+## Learning Objectives
+
+- Understand essential Python libraries for data analysis.
+- Perform numerical computations and array operations.
+- Clean, manipulate, and analyze datasets.
+- Create meaningful data visualizations.
+- Perform statistical analysis.
+- Apply Python libraries to real-world problems.
+
+## Tools & Technologies
+
+- Python
+- Google Colab
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- SciPy
+- Statsmodels
+- GitHub
+
+## Repository Structure
+
+```text
+Python-Libraries-for-DA-and-DS/
+│
+├── 01_NumPy/
+├── 02_Pandas/
+├── 03_Matplotlib/
+├── 04_Seaborn/
+├── 05_SciPy/
+├── 06_Statsmodels/
+│
+└── README.md
+```
+
+## Learning Roadmap & Progress
+
+| No. | Library | Status |
+|---|---|---|
+| 01 | NumPy | Not Started |
+| 02 | Pandas | Not Started |
+| 03 | Matplotlib | Not Started |
+| 04 | Seaborn | Not Started |
+| 05 | SciPy | Not Started |
+| 06 | Statsmodels | Not Started |
+
+## Topics Covered
+
+Topics and practical exercises will be updated as each library is completed.
+
+## Learning Approach
+
+- Practical coding and hands-on exercises.
+- Step-by-step explanations of concepts.
+- Real-world Data Analytics examples.
+- Assignments and problem-solving.
+- Interview-oriented questions.
+- Consistent GitHub documentation.
+
+## Goal
+
+To develop strong practical skills in Python libraries for Data Analytics and build a foundation for advanced Data Science concepts.
+
+---
+
+**Learning Status:** In Progress
