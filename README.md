@@ -33,10 +33,16 @@ The main focus is on developing practical skills required for Data Analyst roles
 Python-Libraries-for-DA-and-DS/
 │
 ├── 01_NumPy/
+│   └── Day_01_NumPy_Introduction.ipynb
+│
 ├── 02_Pandas/
+│
 ├── 03_Matplotlib/
+│
 ├── 04_Seaborn/
+│
 ├── 05_SciPy/
+│
 ├── 06_Statsmodels/
 │
 └── README.md
@@ -46,7 +52,7 @@ Python-Libraries-for-DA-and-DS/
 
 | No. | Library | Status |
 |---|---|---|
-| 01 | NumPy | Not Started |
+| 01 | NumPy | In Progress |
 | 02 | Pandas | Not Started |
 | 03 | Matplotlib | Not Started |
 | 04 | Seaborn | Not Started |
@@ -55,7 +61,13 @@ Python-Libraries-for-DA-and-DS/
 
 ## Topics Covered
 
-Topics and practical exercises will be updated as each library is completed.
+### 01. NumPy
+- Introduction to NumPy
+- Python Lists vs NumPy Arrays
+- Creating NumPy Arrays
+- Basic Array Operations
+
+More topics will be added as learning progresses.
 
 ## Learning Approach
 
