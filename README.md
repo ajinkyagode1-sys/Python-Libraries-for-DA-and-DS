@@ -8,24 +8,24 @@ The main focus is on developing practical skills required for Data Analyst roles
 
 ## Learning Objectives
 
-- Understand essential Python libraries for data analysis.
-- Perform numerical computations and array operations.
-- Clean, manipulate, and analyze datasets.
-- Create meaningful data visualizations.
-- Perform statistical analysis.
-- Apply Python libraries to real-world problems.
+* Understand essential Python libraries for data analysis.
+* Perform numerical computations and array operations.
+* Clean, manipulate, and analyze datasets.
+* Create meaningful data visualizations.
+* Perform statistical analysis.
+* Apply Python libraries to real-world problems.
 
 ## Tools & Technologies
 
-- Python
-- Google Colab
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- SciPy
-- Statsmodels
-- GitHub
+* Python
+* Google Colab
+* NumPy
+* Pandas
+* Matplotlib
+* Seaborn
+* SciPy
+* Statsmodels
+* GitHub
 
 ## Repository Structure
 
@@ -33,16 +33,13 @@ The main focus is on developing practical skills required for Data Analyst roles
 Python-Libraries-for-DA-and-DS/
 │
 ├── 01_NumPy/
-│   └── Day_01_NumPy_Introduction.ipynb
+│   ├── Day_01_NumPy_Introduction.ipynb
+│   └── Day_02_NumPy_Array_Creation_and_Attributes.ipynb
 │
 ├── 02_Pandas/
-│
 ├── 03_Matplotlib/
-│
 ├── 04_Seaborn/
-│
 ├── 05_SciPy/
-│
 ├── 06_Statsmodels/
 │
 └── README.md
@@ -50,33 +47,49 @@ Python-Libraries-for-DA-and-DS/
 
 ## Learning Roadmap & Progress
 
-| No. | Library | Status |
-|---|---|---|
-| 01 | NumPy | In Progress |
-| 02 | Pandas | Not Started |
-| 03 | Matplotlib | Not Started |
-| 04 | Seaborn | Not Started |
-| 05 | SciPy | Not Started |
-| 06 | Statsmodels | Not Started |
+| No. | Library     | Status      |
+| --- | ----------- | ----------- |
+| 01  | NumPy       | In Progress |
+| 02  | Pandas      | Not Started |
+| 03  | Matplotlib  | Not Started |
+| 04  | Seaborn     | Not Started |
+| 05  | SciPy       | Not Started |
+| 06  | Statsmodels | Not Started |
 
 ## Topics Covered
 
 ### 01. NumPy
-- Introduction to NumPy
-- Python Lists vs NumPy Arrays
-- Creating NumPy Arrays
-- Basic Array Operations
+
+**Day 01: Introduction to NumPy**
+
+* What is NumPy?
+* Why do we need NumPy?
+* Python Lists vs NumPy Arrays
+* Creating NumPy Arrays
+* Basic Array Operations
+* Practical Daily Sales Analysis
+
+**Day 02: Array Creation, Attributes & Dimensions**
+
+* Different Array Creation Functions
+* Creating 1D and 2D Arrays
+* NumPy Array Dimensions
+* Array Attributes: ndim, shape, size, dtype
+* NumPy Data Types
+* Type Conversion using astype()
+* Reshaping NumPy Arrays
+* Practical Monthly Sales Analysis
 
 More topics will be added as learning progresses.
 
 ## Learning Approach
 
-- Practical coding and hands-on exercises.
-- Step-by-step explanations of concepts.
-- Real-world Data Analytics examples.
-- Assignments and problem-solving.
-- Interview-oriented questions.
-- Consistent GitHub documentation.
+* Practical coding and hands-on exercises.
+* Step-by-step explanations of concepts.
+* Real-world Data Analytics examples.
+* Assignments and problem-solving.
+* Interview-oriented questions.
+* Consistent GitHub documentation.
 
 ## Goal
 
