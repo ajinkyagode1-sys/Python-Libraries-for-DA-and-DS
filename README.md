@@ -34,7 +34,8 @@ Python-Libraries-for-DA-and-DS/
 │
 ├── 01_NumPy/
 │   ├── Day_01_NumPy_Introduction.ipynb
-│   └── Day_02_NumPy_Array_Creation_and_Attributes.ipynb
+│   ├── Day_02_NumPy_Array_Creation_and_Attributes.ipynb
+│   └── Day_03_NumPy_Indexing_Slicing_and_Filtering.ipynb
 │
 ├── 02_Pandas/
 ├── 03_Matplotlib/
@@ -79,6 +80,17 @@ Python-Libraries-for-DA-and-DS/
 * Type Conversion using astype()
 * Reshaping NumPy Arrays
 * Practical Monthly Sales Analysis
+
+**Day 03: Array Indexing, Slicing & Filtering**
+
+* Array Indexing and Negative Indexing
+* Indexing in 2D Arrays
+* 1D and 2D Array Slicing
+* Boolean Indexing and Filtering
+* Filtering with Multiple Conditions
+* Fancy Indexing
+* Conditional Selection using np.where()
+* Practical Regional Sales Analysis
 
 More topics will be added as learning progresses.
 
