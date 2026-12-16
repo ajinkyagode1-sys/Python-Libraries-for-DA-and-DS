@@ -35,7 +35,8 @@ Python-Libraries-for-DA-and-DS/
 ├── 01_NumPy/
 │   ├── Day_01_NumPy_Introduction.ipynb
 │   ├── Day_02_NumPy_Array_Creation_and_Attributes.ipynb
-│   └── Day_03_NumPy_Indexing_Slicing_and_Filtering.ipynb
+│   ├── Day_03_NumPy_Indexing_Slicing_and_Filtering.ipynb
+│   └── Day_04_NumPy_Mathematical_and_Statistical_Operations.ipynb
 │
 ├── 02_Pandas/
 ├── 03_Matplotlib/
@@ -91,6 +92,19 @@ Python-Libraries-for-DA-and-DS/
 * Fancy Indexing
 * Conditional Selection using np.where()
 * Practical Regional Sales Analysis
+
+**Day 04: Mathematical Functions, Aggregation & Statistical Operations**
+
+* Basic Mathematical Operations
+* Mathematical Functions: sqrt(), square(), abs(), round(), exp(), log()
+* Aggregation Functions: sum(), min(), max(), mean(), prod()
+* Axis-Based Aggregation
+* Statistical Functions: mean(), median(), std(), var()
+* Population vs Sample Statistics
+* Percentile Calculations
+* Cumulative Sum and Product
+* Sorting and Unique Values
+* Practical Monthly Business Performance Analysis
 
 More topics will be added as learning progresses.
 
