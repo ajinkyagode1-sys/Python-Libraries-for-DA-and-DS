@@ -36,7 +36,8 @@ Python-Libraries-for-DA-and-DS/
 │   ├── Day_01_NumPy_Introduction.ipynb
 │   ├── Day_02_NumPy_Array_Creation_and_Attributes.ipynb
 │   ├── Day_03_NumPy_Indexing_Slicing_and_Filtering.ipynb
-│   └── Day_04_NumPy_Mathematical_and_Statistical_Operations.ipynb
+│   ├── Day_04_NumPy_Mathematical_and_Statistical_Operations.ipynb
+│   └── Day_05_NumPy_Array_Manipulation.ipynb
 │
 ├── 02_Pandas/
 ├── 03_Matplotlib/
@@ -105,6 +106,18 @@ Python-Libraries-for-DA-and-DS/
 * Cumulative Sum and Product
 * Sorting and Unique Values
 * Practical Monthly Business Performance Analysis
+
+**Day 05: NumPy Array Manipulation**
+
+* Copy vs View
+* flatten() vs ravel()
+* Reshaping NumPy Arrays
+* Transposing Arrays
+* Joining Arrays using concatenate()
+* Vertical and Horizontal Stacking: vstack(), hstack()
+* Stacking Arrays using stack()
+* Splitting Arrays using split(), vsplit(), hsplit()
+* Practical Branch Sales Data Manipulation
 
 More topics will be added as learning progresses.
 
