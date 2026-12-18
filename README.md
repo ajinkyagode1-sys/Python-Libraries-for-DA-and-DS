@@ -1,3 +1,4 @@
+
 # Python Libraries for Data Analytics and Data Science
 
 ## About This Repository
@@ -37,7 +38,8 @@ Python-Libraries-for-DA-and-DS/
 │   ├── Day_02_NumPy_Array_Creation_and_Attributes.ipynb
 │   ├── Day_03_NumPy_Indexing_Slicing_and_Filtering.ipynb
 │   ├── Day_04_NumPy_Mathematical_and_Statistical_Operations.ipynb
-│   └── Day_05_NumPy_Array_Manipulation.ipynb
+│   ├── Day_05_NumPy_Array_Manipulation.ipynb
+│   └── Day_06_NumPy_Broadcasting_and_Vectorization.ipynb
 │
 ├── 02_Pandas/
 ├── 03_Matplotlib/
@@ -118,6 +120,17 @@ Python-Libraries-for-DA-and-DS/
 * Stacking Arrays using stack()
 * Splitting Arrays using split(), vsplit(), hsplit()
 * Practical Branch Sales Data Manipulation
+
+**Day 06: NumPy Broadcasting and Vectorization**
+
+* Introduction to Broadcasting
+* Broadcasting with Scalars
+* Broadcasting with 1D and 2D Arrays
+* Broadcasting with Rows and Columns
+* NumPy Broadcasting Rules
+* Introduction to Vectorization
+* Vectorized Operations vs Python Loops
+* Practical Regional Product Pricing and Sales Analysis
 
 More topics will be added as learning progresses.
 
