@@ -39,7 +39,8 @@ Python-Libraries-for-DA-and-DS/
 │   ├── Day_03_NumPy_Indexing_Slicing_and_Filtering.ipynb
 │   ├── Day_04_NumPy_Mathematical_and_Statistical_Operations.ipynb
 │   ├── Day_05_NumPy_Array_Manipulation.ipynb
-│   └── Day_06_NumPy_Broadcasting_and_Vectorization.ipynb
+│   ├── Day_06_NumPy_Broadcasting_and_Vectorization.ipynb
+│   └── Day_07_NumPy_Random_Number_Generation_and_Probability_Simulation.ipynb
 │
 ├── 02_Pandas/
 ├── 03_Matplotlib/
@@ -131,6 +132,21 @@ Python-Libraries-for-DA-and-DS/
 * Introduction to Vectorization
 * Vectorized Operations vs Python Loops
 * Practical Regional Product Pricing and Sales Analysis
+
+**Day 07: NumPy Random Number Generation and Probability Simulation**
+
+* Introduction to Random Number Generation
+* NumPy Random Generator using default_rng()
+* Generating Random Numbers using random() and integers()
+* Setting a Random Seed
+* Random Sampling using choice()
+* Sampling With and Without Replacement
+* Shuffling and Permutation
+* Probability Distributions: Uniform, Normal, Binomial and Poisson
+* Practical Probability Simulation
+* Coin Toss Simulation
+* Practical Customer Purchase Simulation
+* Quality Inspection Simulation
 
 More topics will be added as learning progresses.
 
