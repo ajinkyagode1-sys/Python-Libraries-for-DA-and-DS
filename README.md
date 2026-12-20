@@ -40,7 +40,8 @@ Python-Libraries-for-DA-and-DS/
 │   ├── Day_04_NumPy_Mathematical_and_Statistical_Operations.ipynb
 │   ├── Day_05_NumPy_Array_Manipulation.ipynb
 │   ├── Day_06_NumPy_Broadcasting_and_Vectorization.ipynb
-│   └── Day_07_NumPy_Random_Number_Generation_and_Probability_Simulation.ipynb
+│   ├── Day_07_NumPy_Random_Number_Generation_and_Probability_Simulation.ipynb
+│   └── Day_08_NumPy_Linear_Algebra_Missing_Values_and_Revision.ipynb
 │
 ├── 02_Pandas/
 ├── 03_Matplotlib/
@@ -55,7 +56,7 @@ Python-Libraries-for-DA-and-DS/
 
 | No. | Library     | Status      |
 | --- | ----------- | ----------- |
-| 01  | NumPy       | In Progress |
+| 01  | NumPy       | Completed   |
 | 02  | Pandas      | Not Started |
 | 03  | Matplotlib  | Not Started |
 | 04  | Seaborn     | Not Started |
@@ -147,6 +148,23 @@ Python-Libraries-for-DA-and-DS/
 * Coin Toss Simulation
 * Practical Customer Purchase Simulation
 * Quality Inspection Simulation
+
+**Day 08: NumPy Linear Algebra, Missing Values and Revision**
+
+* Introduction to Linear Algebra
+* Vector Operations
+* Dot Product
+* Matrix Multiplication using dot(), matmul() and @
+* Transpose of a Matrix
+* Determinant and Inverse of a Matrix
+* Solving Linear Equations using np.linalg.solve()
+* Handling Missing Values using np.nan
+* Identifying Missing Values using np.isnan()
+* Statistical Operations with Missing Values: nanmean(), nanmedian(), nansum()
+* Replacing Missing Values using nan_to_num()
+* Practical Data Cleaning
+* NumPy Revision
+* Practical Branch Performance and Data Cleaning
 
 More topics will be added as learning progresses.
 
