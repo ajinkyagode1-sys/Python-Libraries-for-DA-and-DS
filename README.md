@@ -44,6 +44,8 @@ Python-Libraries-for-DA-and-DS/
 │   └── Day_08_NumPy_Linear_Algebra_Missing_Values_and_Revision.ipynb
 │
 ├── 02_Pandas/
+│   └── Day_09_Pandas_Introduction_Series_and_DataFrames.ipynb
+│
 ├── 03_Matplotlib/
 ├── 04_Seaborn/
 ├── 05_SciPy/
@@ -56,8 +58,8 @@ Python-Libraries-for-DA-and-DS/
 
 | No. | Library     | Status      |
 | --- | ----------- | ----------- |
-| 01  | NumPy       | Completed   |
-| 02  | Pandas      | Not Started |
+| 01  | NumPy       | ✔Completed |
+| 02  | Pandas      | In Progress |
 | 03  | Matplotlib  | Not Started |
 | 04  | Seaborn     | Not Started |
 | 05  | SciPy       | Not Started |
@@ -165,6 +167,24 @@ Python-Libraries-for-DA-and-DS/
 * Practical Data Cleaning
 * NumPy Revision
 * Practical Branch Performance and Data Cleaning
+
+### 02. Pandas
+
+**Day 09: Pandas Introduction, Series and DataFrames**
+
+* Introduction to Pandas
+* Why Do We Need Pandas?
+* NumPy vs Pandas
+* Pandas Data Structures: Series and DataFrame
+* Creating a Pandas Series
+* Series Indexing and Attributes
+* Creating DataFrames using Dictionaries, Lists and NumPy Arrays
+* DataFrame Attributes: shape, size, ndim, columns, index, dtypes, values
+* Selecting Single and Multiple Columns
+* Inspecting Data using head(), tail() and sample()
+* Understanding Data Types
+* Practical Employee Data Analysis
+* Practical Product Inventory Analysis
 
 More topics will be added as learning progresses.
 
