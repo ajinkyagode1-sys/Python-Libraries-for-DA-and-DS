@@ -1,4 +1,3 @@
-
 # Python Libraries for Data Analytics and Data Science
 
 ## About This Repository
@@ -44,7 +43,8 @@ Python-Libraries-for-DA-and-DS/
 │   └── Day_08_NumPy_Linear_Algebra_Missing_Values_and_Revision.ipynb
 │
 ├── 02_Pandas/
-│   └── Day_09_Pandas_Introduction_Series_and_DataFrames.ipynb
+│   ├── Day_09_Pandas_Introduction_Series_and_DataFrames.ipynb
+│   └── Day_10_Pandas_Data_Inspection_and_Data_Selection.ipynb
 │
 ├── 03_Matplotlib/
 ├── 04_Seaborn/
@@ -185,6 +185,23 @@ Python-Libraries-for-DA-and-DS/
 * Understanding Data Types
 * Practical Employee Data Analysis
 * Practical Product Inventory Analysis
+
+**Day 10: Pandas Data Inspection and Data Selection**
+
+* Understanding Data Inspection in Pandas
+* Inspecting Data using info()
+* Understanding Statistical Summary using describe()
+* Checking DataFrame Shape, Columns and Index
+* Selecting Rows using loc[]
+* Selecting Rows using iloc[]
+* Selecting Specific Rows and Columns
+* Understanding Label-Based vs Position-Based Selection
+* Selecting Data using Conditional Indexing
+* Applying Multiple Conditions
+* Selecting Data using isin()
+* Selecting Data using between()
+* Practical Employee Data Analysis
+* Practical Customer Sales Analysis
 
 More topics will be added as learning progresses.
 
