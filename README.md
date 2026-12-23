@@ -44,7 +44,8 @@ Python-Libraries-for-DA-and-DS/
 │
 ├── 02_Pandas/
 │   ├── Day_09_Pandas_Introduction_Series_and_DataFrames.ipynb
-│   └── Day_10_Pandas_Data_Inspection_and_Data_Selection.ipynb
+│   ├── Day_10_Pandas_Data_Inspection_and_Data_Selection.ipynb
+│   └── Day_11_Pandas_Sorting_Ranking_and_Column_Operations.ipynb
 │
 ├── 03_Matplotlib/
 ├── 04_Seaborn/
@@ -202,6 +203,25 @@ Python-Libraries-for-DA-and-DS/
 * Selecting Data using between()
 * Practical Employee Data Analysis
 * Practical Customer Sales Analysis
+
+**Day 11: Pandas Sorting, Ranking and Column Operations**
+
+* Understanding Data Sorting in Pandas
+* Sorting Data using sort_values()
+* Sorting Data in Ascending and Descending Order
+* Sorting Data using Multiple Columns
+* Sorting Data using sort_index()
+* Selecting Top and Bottom Records using nlargest() and nsmallest()
+* Ranking Data using rank()
+* Adding New Columns to a DataFrame
+* Creating Columns using Existing Columns
+* Updating Existing Column Values
+* Renaming DataFrame Columns using rename()
+* Removing Columns using drop()
+* Inserting Columns using insert()
+* Setting and Resetting DataFrame Index
+* Practical Employee Performance Analysis
+* Practical Product Sales Analysis
 
 More topics will be added as learning progresses.
 
