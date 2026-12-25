@@ -47,7 +47,8 @@ Python-Libraries-for-DA-and-DS/
 │   ├── Day_09_Pandas_Introduction_Series_and_DataFrames.ipynb
 │   ├── Day_10_Pandas_Data_Inspection_and_Data_Selection.ipynb
 │   ├── Day_11_Pandas_Sorting_Ranking_and_Column_Operations.ipynb
-│   └── Day_12_Pandas_GroupBy_and_Aggregation.ipynb
+│   ├── Day_12_Pandas_GroupBy_and_Aggregation.ipynb
+│   └── Day_13_Pandas_Handling_Missing_Data.ipynb
 │
 ├── 03_Matplotlib/
 ├── 04_Seaborn/
@@ -204,6 +205,21 @@ Python-Libraries-for-DA-and-DS/
 - Understanding value_counts()
 - Practical Employee Department Analysis
 - Practical Product Sales Analysis
+
+**Day 13: Pandas Handling Missing Data**
+- Understanding Missing Data in Pandas
+- Identifying Missing Values using isnull() and isna()
+- Identifying Available Values using notnull()
+- Counting Missing Values in a Dataset
+- Calculating Missing Value Percentages
+- Removing Missing Values using dropna()
+- Filling Missing Values using fillna()
+- Handling Missing Values in Numerical Columns
+- Handling Missing Values in Categorical Columns
+- Forward Fill (ffill) and Backward Fill (bfill)
+- Replacing Values using replace()
+- Practical Employee Data Cleaning
+- Practical Customer Data Cleaning
 
 ### 03. Matplotlib
 
