@@ -48,7 +48,8 @@ Python-Libraries-for-DA-and-DS/
 │   ├── Day_10_Pandas_Data_Inspection_and_Data_Selection.ipynb
 │   ├── Day_11_Pandas_Sorting_Ranking_and_Column_Operations.ipynb
 │   ├── Day_12_Pandas_GroupBy_and_Aggregation.ipynb
-│   └── Day_13_Pandas_Handling_Missing_Data.ipynb
+│   ├── Day_13_Pandas_Handling_Missing_Data.ipynb
+│   └── Day_14_Pandas_Data_Transformation_and_Apply_Functions.ipynb
 │
 ├── 03_Matplotlib/
 ├── 04_Seaborn/
@@ -220,6 +221,20 @@ Python-Libraries-for-DA-and-DS/
 - Replacing Values using replace()
 - Practical Employee Data Cleaning
 - Practical Customer Data Cleaning
+
+**Day 14: Pandas Data Transformation and Apply Functions**
+- Understanding Data Transformation in Pandas
+- Applying Functions using apply()
+- Transforming Series Values using map()
+- Applying Functions Row-wise and Column-wise
+- Using Lambda Functions
+- Applying Element-wise Operations using DataFrame.map()
+- Transforming Data Types using astype()
+- Converting Values using pd.to_numeric()
+- Performing String Operations using .str
+- Mapping and Transforming Categorical Values
+- Practical Employee Data Transformation
+- Practical Customer Data Transformation
 
 ### 03. Matplotlib
 
